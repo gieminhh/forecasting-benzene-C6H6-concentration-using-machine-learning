@@ -19,6 +19,7 @@ Evaluate models using MAE, RMSE, R²
 Visualize prediction results and compare models
 
 📂 Folder & file structure
+
 ├── AirQuality.csv # Original data
 ├── benzene_prediction.py # Linear Regression & Random Forest model code
 ├── benzene_prediction1.py # LSTM model code
