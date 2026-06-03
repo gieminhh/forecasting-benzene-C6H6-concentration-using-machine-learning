@@ -20,13 +20,13 @@ Visualize prediction results and compare models
 
 📂 Folder & file structure
 
-├── AirQuality.csv # Original data
-├── benzene_prediction.py # Linear Regression & Random Forest model code
-├── benzene_prediction1.py # LSTM model code
-├── check_data.py # Data checking and description
-├── comparison_plots.png # Comparison plots of predictions between models
-├── metrics_comparison.png # Comparison plots of MAE, RMSE, R²
-└── README.md # Project description document
+AirQuality.csv # Original data
+benzene_prediction.py # LSTM optimized 
+benzene_prediction1.py # oringal LSTM
+check_data.py # Data checking and description
+comparison_plots.png # Comparison plots of predictions between models
+metrics_comparison.png # Comparison plots of MAE, RMSE, R²
+README.md # Project description document
 
 🧠 Models used
 1. Linear Regression
